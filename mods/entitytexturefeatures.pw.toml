@@ -1,13 +1,13 @@
 name = "[ETF] Entity Texture Features"
-filename = "entity_texture_features_forge_1.20.1-5.2.3.jar"
+filename = "entity_texture_features-7.2.8-1.20.1-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/DPuUdAbv/entity_texture_features_forge_1.20.1-5.2.3.jar"
-hash-format = "sha1"
-hash = "f9191209fc54cc7fe5b9c8a4150823d500e4128d"
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/8746skVG/entity_texture_features-7.2.8-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "5bdf3df1206d285b8aae8d9e67ae8ed684d2c3eef8d4bce9cbb8beb16c298fceee1a4c4731e14e98320087294681c66355b7130d31c6ebad6eabcc1c488a3c7d"
 
 [update]
 [update.modrinth]
 mod-id = "BVzZfTc1"
-version = "DPuUdAbv"
+version = "8746skVG"

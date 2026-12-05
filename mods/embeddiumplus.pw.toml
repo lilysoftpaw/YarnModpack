@@ -1,13 +1,13 @@
 name = "Embeddium++"
-filename = "embeddiumplus-1.20.1-v1.2.5.jar"
+filename = "chloride-FORGE-mc1.20.1-v2.0.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yD9qW65f/versions/2Lih5fsH/embeddiumplus-1.20.1-v1.2.5.jar"
-hash-format = "sha1"
-hash = "d49158df0c6a0cd99c6fdc092c410838908695d3"
+url = "https://cdn.modrinth.com/data/yD9qW65f/versions/qcqyFV4S/chloride-FORGE-mc1.20.1-v2.0.1.jar"
+hash-format = "sha512"
+hash = "4b909d8c67a138601de2884ee6807e2bb89265055ea0c7bbf03067fd44481a86bbb71b819c47842117419503b9e556909a164aa67242d1ddbfcb6669e2dc240d"
 
 [update]
 [update.modrinth]
 mod-id = "yD9qW65f"
-version = "2Lih5fsH"
+version = "qcqyFV4S"
