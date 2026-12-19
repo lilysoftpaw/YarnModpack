@@ -1,13 +1,13 @@
 name = "Just Enough Items"
-filename = "jei-1.20.1-forge-15.3.0.4.jar"
+filename = "jei-1.20.1-forge-15.75.0.244.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/PeYsGsQy/jei-1.20.1-forge-15.3.0.4.jar"
-hash-format = "sha1"
-hash = "1a431d34991d51998f9971c4291bac2d58eaa154"
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+hash-format = "sha512"
+hash = "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910"
 
 [update]
 [update.modrinth]
 mod-id = "u6dRKJwZ"
-version = "PeYsGsQy"
+version = "8v3RFqan"
