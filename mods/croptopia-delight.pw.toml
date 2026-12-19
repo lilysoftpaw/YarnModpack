@@ -1,13 +1,13 @@
 name = "Croptopia Delight"
-filename = "CroptopiaDelight-1.20.1_1.2.2-forge.jar"
+filename = "croptopiadelight-2.0.0-1.16.5-1.20.1-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/z2Ihxkgp/versions/ERCDfnVj/CroptopiaDelight-1.20.1_1.2.2-forge.jar"
-hash-format = "sha1"
-hash = "ef8af9a2317c0023d5234054e517f9c4333297de"
+url = "https://cdn.modrinth.com/data/z2Ihxkgp/versions/9K4MWyuN/croptopiadelight-2.0.0-1.16.5-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "5c97b91aac0192b498bb7ba719b6251b0eb8c38b013165c5ff54415b551a5f4caee65bdfb19ad6658b7c5065fba4bd89fa40718acdab1aa76c01d2ff744e1bfb"
 
 [update]
 [update.modrinth]
 mod-id = "z2Ihxkgp"
-version = "ERCDfnVj"
+version = "9K4MWyuN"
