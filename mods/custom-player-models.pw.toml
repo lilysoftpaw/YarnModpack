@@ -1,13 +1,13 @@
 name = "Customizable Player Models"
-filename = "CustomPlayerModels-1.20-0.6.15a.jar"
+filename = "CustomPlayerModels-1.20-0.6.28a.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/h1E7sQNL/versions/xY8upCPl/CustomPlayerModels-1.20-0.6.15a.jar"
-hash-format = "sha1"
-hash = "7a6a74a5aa1e1b05c6221466535b7d22b0a86c6f"
+url = "https://cdn.modrinth.com/data/h1E7sQNL/versions/2TmXwX5W/CustomPlayerModels-1.20-0.6.28a.jar"
+hash-format = "sha512"
+hash = "5ad030f7b0bceb0e8898d0deae81a94339f5fbbebed38a4bef0c38682b1e4b18fadcaa936cfa9b491364fa03c27b56fe1b0f62ce03b6539c97f58785ef362f9f"
 
 [update]
 [update.modrinth]
 mod-id = "h1E7sQNL"
-version = "xY8upCPl"
+version = "2TmXwX5W"
